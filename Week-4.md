@@ -6,8 +6,8 @@ Here are some sketches i made:
 ![sketch1](imgur.com/sketch1.jpeg "Logo Title Text 1")
 ![sketch2](imgur.com/sketch1.jpeg "Logo Title Text 1")
 
-### Wireflow
-![sketch3](imgur.com/sketch1.jpeg "Logo Title Text 1")
+### Sitemap
+![sitemap](https://i.imgur.com/x16hgnT.png "Sitemap")
 
 ## packages
 it had to be a node app but i was free to fill in packages i thought were necessary as long as i could explain why.

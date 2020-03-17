@@ -61,7 +61,7 @@ nice empty/zero state from Bumble when you don't have any matches yet.
 ## Bumble 
 
 <details>
-<summary>Zero state/empty state</summary>
+<summary>Explaining concept</summary>
 <img src="https://i.imgur.com/d3uG5dR.png" width="500">
 
 with this screen they explain the concept every time. nice.
@@ -73,7 +73,7 @@ This is a step before the chat though but still a nice pattern I wanted to inclu
 
 
 <details>
-<summary>Zero state/empty state</summary>
+<summary>Explaining concept/feedback</summary>
 <img src="https://i.imgur.com/6BDopiG.png" width="500">
 
 Bumble back at it with the good user feedforward and interesting concept.

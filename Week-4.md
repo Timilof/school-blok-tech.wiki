@@ -5,6 +5,8 @@ In week 4 i started building the application based on the sketches i made and id
 ### Wireflow
 <img src="https://i.imgur.com/U25Dm5v.jpg" width="600">  
 
+For my feature everything starts on the chat overview screen. If the user has active chats he can access those simply by clicking on the chat link. It's the same if the user has new matches however the difference is that if and when a user engages in conversation the non-active match becomes an active chat. That's it.
+
 ### Sitemap
 <img src="https://i.imgur.com/Yq0HvBG.jpg" width="500">  
 

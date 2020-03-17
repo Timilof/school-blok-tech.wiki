@@ -3,7 +3,7 @@ In week 4 i started building the application based on the sketches i made and id
 
 
 ### Wireflow
-<img src="https://i.imgur.com/U25Dm5v.jpg" width="600">  
+<img src="https://i.imgur.com/U25Dm5v.jpg">  
 
 For my feature everything starts on the chat overview screen. If the user has active chats he can access those simply by clicking on the chat link. It's the same if the user has new matches however the difference is that if and when a user engages in conversation the non-active match becomes an active chat. That's it.
 
@@ -30,4 +30,20 @@ it had to be a node app but i was free to fill in packages i thought were necess
 ---  
 ## Design and UX
 
-baldibalbla
+Making the app I tried to involve my learnings from the research fase when designing. So what I kept in mind were warm colors, rounded corners, good contrast and also to put a cute emoji or icon somewhere seeing as that came back a few times.
+
+#### colors  
+  
+So for the colors I wanted something basic and with which the link to dating would be made easily. I looked for warm colors and picked a pastel pink, a shade of red and white.  
+Most apps use a white background seeing as it's very calm and an easy argument to make.  
+
+<img src="https://i.imgur.com/Yq0HvBG.jpg" width="700">  
+
+here are the colors i use in the app.
+
+
+#### UX  
+  I did what most apps do and made the chat extremely simple, as not to overwhelm the user.  
+  furthermore I try to give the user feedback where necessary/expected to make it easier to understand actions and navigate easier through the app.  
+The rest of the chat is relatively straightforward.  
+

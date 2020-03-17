@@ -77,3 +77,11 @@ Bumble back at it with the good user feedforward and interesting concept.
 I like this one the most and actually want my feature to reflect the usability and feedback in the way Bumble does.
 
 </details>
+
+---
+
+## Results of my research:
+ Most of the apps have a soft look and feel. so think rounded edges, pastels and soft transitions.
+ The active chats (people you are chatting with) are separated from the inactive ones.
+ Most apps include the a timestamp and make the messages look different depending on who they are from.(but that makes sense).
+ Most apps display the last sent message in the chat overview page. So it's not a mystery to what was last said.

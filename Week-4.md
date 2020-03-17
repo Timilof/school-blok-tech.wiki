@@ -1,13 +1,12 @@
 
-In week 4 i started building the application based on the sketches i made and ideas i had in mind, starting with a basic routing and doing research into what I would need in order to put it all together.
+In week 4 i started building the application based on the sketches i made and ideas i had in mind, starting with a basic routing and doing research into what I would need in order to put it all together.  
 
-Here are some sketches i made:
 
-![sketch1](imgur.com/sketch1.jpeg "Logo Title Text 1")
-![sketch2](imgur.com/sketch1.jpeg "Logo Title Text 1")
+### Wireflow
+<img src="https://i.imgur.com/U25Dm5v.jpg" width="600">  
 
 ### Sitemap
-<img src="https://i.imgur.com/x16hgnT.png" width="500">  
+<img src="https://i.imgur.com/Yq0HvBG.jpg" width="500">  
 
 Above is the sitemap of the feature I'll be building. It is extremely simple, the user has two pages they can navigate between; chat overview page and the chat page. I make a distinction between a new chat and entering an already existing chat but the pages will in fact be the same save for that one has a zero state and the other has the chat history.
 

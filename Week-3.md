@@ -8,6 +8,8 @@ So I decided it would be a good idea to test each out and see for myself which p
 Hinge
 ![Hinge chats work with a turn based chat](https://i.imgur.com/QO5wNp3.png "Hinge chats work with a turn based chat")
 
+---
+
 Happn
 
 
@@ -15,6 +17,8 @@ Happn
 
 
 not very exciting chat form Happn :-(
+
+---
 
 Tinder
 
@@ -29,6 +33,8 @@ Tinder allows you to like individual messages as well. That is exciting, the res
 
 
 Tinder shows matches you aren't yet chatting with in a cool way, that's nice.
+
+---
 
 Bumble 
 

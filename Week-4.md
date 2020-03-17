@@ -37,7 +37,7 @@ Making the app I tried to involve my learnings from the research fase when desig
 So for the colors I wanted something basic and with which the link to dating would be made easily. I looked for warm colors and picked a pastel pink, a shade of red and white.  
 Most apps use a white background seeing as it's very calm and an easy argument to make.  
 
-<img src="https://i.imgur.com/Yq0HvBG.jpg" width="700">  
+<img src="https://i.imgur.com/ISmDQB2.png" width="700">  
 
 here are the colors i use in the app.
 

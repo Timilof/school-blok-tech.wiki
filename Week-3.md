@@ -1,10 +1,10 @@
-# Week 3
-
 In this week I did research into dating apps, interesting apps, features and patterns and which would be suitable for the assignment.
 
 Of course i landed on the same applications everyone did; [Tinder](https://www.tinder.com), [Happn](https://www.happn.com), [Hinge](https://www.hinge.com) and [Bumble](https://www.bumble.com).
 So I decided it would be a good idea to test each out and see for myself which patterns were best applicable, here are my findings:
 
+
+## Hinge
 <details>
 <summary>Hinge</summary>
 <br>
@@ -14,7 +14,7 @@ Hinge works with a turn based chat which is interesting butI've found it a bit a
 
 ---
 
-
+## Happn
 <details>
 <summary>Happn</summary>
 <br>
@@ -56,9 +56,6 @@ Tinder shows matches you aren't yet chatting with in a cool way, that's nice.
 nice empty/zero state from Bumble when you don't have any matches yet.
 </details>
 
-
-
-## Bumble 
 
 <details>
 <summary>Explaining concept</summary>

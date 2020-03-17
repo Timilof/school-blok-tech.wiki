@@ -19,6 +19,7 @@ Hinge works with a turn based chat which is interesting butI've found it a bit a
 <summary>Happn</summary>
 <br>
 <img src="https://i.imgur.com/nCs1eRN.png" width="500" alt="Happn has a very boring chat">
+
 not very exciting chat form, but it works. (the feature I ended up building is even more boring than this)
 
 </details>
@@ -28,15 +29,10 @@ not very exciting chat form, but it works. (the feature I ended up building is e
 ## Tinder
 
 <details>
-<summary>Tinder has an okay chat</summary>
-<br>
-<img src="https://i.imgur.com/0G1YrEM.png" width="500">
-</details>
-
-<details>
 <summary>likes on messages</summary>
 <br>
 <img src="https://i.imgur.com/0G1YrEM.png" width="500">
+
 Tinder allows you to like individual messages as well. That is exciting, the rest not so much.
 </details>
 
@@ -44,6 +40,7 @@ Tinder allows you to like individual messages as well. That is exciting, the res
 <summary>Matches and chats in one screen</summary>
 <br>
 <img src="https://i.imgur.com/oqtZaIA.png" width="500">
+
 Tinder shows matches you aren't yet chatting with in a cool way, that's nice.
 </details>
 
@@ -52,25 +49,34 @@ Tinder shows matches you aren't yet chatting with in a cool way, that's nice.
 
 ## Bumble 
 
-
-![Bumble chat](https://i.imgur.com/yEyGWxO.png "Nice zero state from Bumble")
-
+<details>
+<summary>Zero state/empty state</summary>
+<img src="https://i.imgur.com/yEyGWxO.png" width="500">
 
 nice empty/zero state from Bumble when you don't have any matches yet.
+</details>
+
+
 
 ## Bumble 
 
-
-![Bumble chat](https://i.imgur.com/d3uG5dR.png "Nice user feedforward from Bumble")
-
+<details>
+<summary>Zero state/empty state</summary>
+<img src="https://i.imgur.com/d3uG5dR.png" width="500">
 
 with this screen they explain the concept every time. nice.
 This is a step before the chat though but still a nice pattern I wanted to include.
 
+</details>
 
 
-![Bumble chat](https://i.imgur.com/6BDopiG.png "Nice user feedforward from Bumble")
 
 
-Bumble back at it with the good user feedforward and concept.
+<details>
+<summary>Zero state/empty state</summary>
+<img src="https://i.imgur.com/6BDopiG.png" width="500">
 
+Bumble back at it with the good user feedforward and interesting concept.
+I like this one the most and actually want my feature to reflect the usability and feedback in the way Bumble does.
+
+</details>

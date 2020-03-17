@@ -21,4 +21,10 @@ it had to be a node app but i was free to fill in packages i thought were necess
 #### mongoDB
     Online database for storing all my chat data, currently also storing the data of the matches. 
 #### dotenv
-    For making a secret file available in my server.
+    For making a secret file available in my server.  
+
+
+---  
+## Design and UX
+
+baldibalbla

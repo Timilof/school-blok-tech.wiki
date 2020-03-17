@@ -5,18 +5,24 @@ In this week I did research into dating apps, interesting apps, features and pat
 Of course i landed on the same applications everyone did; [Tinder](https://www.tinder.com), [Happn](https://www.happn.com), [Hinge](https://www.hinge.com) and [Bumble](https://www.bumble.com).
 So I decided it would be a good idea to test each out and see for myself which patterns were best applicable, here are my findings:
 
-## Hinge
+<details>
+<summary>Hinge</summary>
+<br>
 ![Hinge chats work with a turn based chat](https://i.imgur.com/QO5wNp3.png "Hinge chats work with a turn based chat")
+
+Hinge works with a turn based chat which is interesting butI've found it a bit annoying due to the number of notifications you get when it's your "turn"
+</details>
 
 ---
 
-## Happn
 
-
+<details>
+<summary>Happn</summary>
+<br>
 ![Happn](https://i.imgur.com/nCs1eRN.png "Happn has a very boring chat")
+not very exciting chat form, but it works. (the feature I ended up building is even more boring than this)
 
-
-not very exciting chat form Happn :-(
+</details>
 
 ---
 

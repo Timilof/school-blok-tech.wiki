@@ -5,12 +5,12 @@ In this week I did research into dating apps, interesting apps, features and pat
 Of course i landed on the same applications everyone did; [Tinder](https://www.tinder.com), [Happn](https://www.happn.com), [Hinge](https://www.hinge.com) and [Bumble](https://www.bumble.com).
 So I decided it would be a good idea to test each out and see for myself which patterns were best applicable, here are my findings:
 
-Hinge
+## Hinge
 ![Hinge chats work with a turn based chat](https://i.imgur.com/QO5wNp3.png "Hinge chats work with a turn based chat")
 
 ---
 
-Happn
+## Happn
 
 
 ![Happn](https://i.imgur.com/nCs1eRN.png "Happn has a very boring chat")
@@ -20,7 +20,7 @@ not very exciting chat form Happn :-(
 
 ---
 
-Tinder
+## Tinder
 
 
 ![Tinder chat](https://i.imgur.com/0G1YrEM.png "Tinder has an okay chat")
@@ -36,7 +36,7 @@ Tinder shows matches you aren't yet chatting with in a cool way, that's nice.
 
 ---
 
-Bumble 
+## Bumble 
 
 
 ![Bumble chat](https://i.imgur.com/yEyGWxO.png "Nice zero state from Bumble")
@@ -44,7 +44,7 @@ Bumble
 
 nice empty/zero state from Bumble when you don't have any matches yet.
 
-Bumble 
+## Bumble 
 
 
 ![Bumble chat](https://i.imgur.com/d3uG5dR.png "Nice user feedforward from Bumble")

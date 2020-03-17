@@ -5,4 +5,5 @@ I didn't initially follow backend on a weekly basis due to some personal issues 
 The job story i chose was eventually solved with a chatting feature: 
 
 ## Job story
-I want to be able to engage in conversation, potentially leading to a date/dates with my matches. I want to be able to disengage as well.
+> I want to be able to engage in conversation, potentially leading to a date/dates with my matches. I want to be  
+> able to disengage as well.

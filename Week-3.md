@@ -1,4 +1,4 @@
-# Week 2
+# Week 3
 
 In this week I did research into dating apps, interesting apps, features and patterns and which would be suitable for the assignment.
 

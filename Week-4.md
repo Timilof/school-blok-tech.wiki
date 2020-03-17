@@ -7,7 +7,9 @@ Here are some sketches i made:
 ![sketch2](imgur.com/sketch1.jpeg "Logo Title Text 1")
 
 ### Sitemap
-![sitemap](https://i.imgur.com/x16hgnT.png "Sitemap")
+<img src="https://i.imgur.com/x16hgnT.png" width="500">  
+
+Above is the sitemap of the feature I'll be building. It is extremely simple, the user has two pages they can navigate between; chat overview page and the chat page. I make a distinction between a new chat and entering an already existing chat but the pages will in fact be the same save for that one has a zero state and the other has the chat history.
 
 ## packages
 it had to be a node app but i was free to fill in packages i thought were necessary as long as i could explain why.

@@ -7,7 +7,7 @@ it had to be a node app but i was free to fill in packages i thought were necess
 #### socketIO
     I used sockets to make rooms to which i could emit the chat messages to. I sort of learned this last year but wasn't any good at it to be honest. I also used this to handle many events between the client and the server without having to re-render any pages. (I thought of removing it to make this progressively enhanced but the pros outweigh the cons in this case and it really makes many small features much easier to implement).
 #### Express
-    I used Express for the 
+    I used Express to render views
 #### Ejs
     I used Ejs as my template engine to render a page dynamically.
 #### mongoDB
@@ -16,4 +16,4 @@ it had to be a node app but i was free to fill in packages i thought were necess
     For making a secret file available in my server.  
 ---  
 ### linter
-  I'm using prettier, an extension for vscode to ensure my code is legible and consistent. Other than that I didn't think an actual linter was necessary. I also am not using a validator outside of the regular vscode validator.
+  I'm using prettier, an extension for vscode to ensure my code is legible and consistent, I am quite clumsy with nesting so I like using prettier especially if I know I'll have to show other people my work. Other than that I didn't think an actual linter was necessary. I also am not using a validator outside of the regular vscode validator.

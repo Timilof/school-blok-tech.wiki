@@ -16,4 +16,20 @@ it had to be a node app but i was free to fill in packages i thought were necess
     For making a secret file available in my server.  
 ---  
 ### linter
-  I'm using prettier, an extension for vscode to ensure my code is legible and consistent, I am quite clumsy with nesting so I like using prettier especially if I know I'll have to show other people my work. Other than that I didn't think an actual linter was necessary. I also am not using a validator outside of the regular vscode validator.
+  I'm using prettier, an extension for vscode to ensure my code is legible and consistent, I am quite clumsy with nesting so I like using prettier especially if I know I'll have to show other people my work. Other than that I didn't think an actual linter was necessary. I also am not using a validator outside of the regular vscode validator.  
+
+---  
+
+### Coding principles
+<ul>
+<li>I use double quotes</li>
+<li>tabs for indenting</li>
+<li>I place a semicolon after each line in js</li>
+<li>I write in Es6 so I can make use of arrow function and forEach</li>
+</ul>  
+
+this is my setup for extensions:  
+
+<img src="https://i.imgur.com/gDbYtV1.png" width="800">
+
+

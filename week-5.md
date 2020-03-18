@@ -14,6 +14,9 @@ it had to be a node app but i was free to fill in packages i thought were necess
     Online database for storing all my chat data, currently also storing the data of the matches. 
 #### dotenv
     For making a secret file available in my server.  
+
+I ended up using the sockets to handle all events coming from the client so I wouldn't need any page reloads, which allows me to not have to pass data as often, also used it to make sure I was emitting to the right clients for each chat.  
+I checked for other packages ([Lightstreamer](https://lightstreamer.com/)) that offer similar tools to reach my goal but the availability of documentation and simply the number of people who have done what i wanted to do was so high so I thought socketIO would be the most suitable.  
 ---  
 ### linter
   I'm using prettier, an extension for vscode to ensure my code is legible and consistent, I am quite clumsy with nesting so I like using prettier especially if I know I'll have to show other people my work. Other than that I didn't think an actual linter was necessary. I also am not using a validator outside of the regular vscode validator.  

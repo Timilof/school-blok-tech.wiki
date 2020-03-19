@@ -1,6 +1,6 @@
 # Progressive enhancement
 
-My feature really lends itself to progressive enhancement. So far I have been working with sockets to handle all events and rendering all chats in real-time, to progressively enhance it I thought it would be an easy task to remove the reliability on sockets.  
+This is how I'd progressively enhance my feature. My feature really lends itself to progressive enhancement. So far I have been working with sockets to handle all events and rendering all chats in real-time, to progressively enhance it I thought it would be an easy task to remove the reliability on sockets.  
 In short I wanted my app to still function without Javascript. To do this I switched javascript off in the developer settings and got to building.  
 To skip a lot of stuff you can say it just works by using bodyParser to get the contents of the input field, write that to the server, after that is done it fetches the new database content and sends that back to the client, where with the help of ejs we reload/render a new page with the new contents of the chat. That's it. Thats a way in which you can progressively enhance a chat.  
 The enhanced version though enables us to use javascript and we enhance the users experience in the following way. We add a new event listener on the input field and remove the post method, now socketIO comes in which allows us to send events from client to server and back again which makes it possible to do all kinds of cool things... and all of this in real-time!!  

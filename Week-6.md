@@ -22,5 +22,24 @@ Something that would break in those browser are my foreaches, I like using forea
 
 
 I did it like so:  
-```bla di bla some code
+```
+function featureCheck(feature, where, type) {
+   return feature in where
+       && type ?
+           typeof where[feature] === type
+           : true
+}
+
+
+function enableScript() {
+   return featureCheck('classList', document.body)
+       && featureCheck('Array', Array.prototype, 'function')
+       && featureCheck('querySelectorAll', document.body, 'function')
+       && featureCheck('getElementById', document.body)
+       && featureCheck('forEach', document.body, function)
+}
+
+if (enableScript()) {
+// the rest of all javascript functionalities here...
+}
 ```

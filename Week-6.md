@@ -14,6 +14,11 @@ I made use of [CanIUse](https://caniuse.com/#search=flexbox) to check my stuff s
 A check would be like this:  
 
 ```
+@supports (display: flex) {
+  div {
+    display: flex;
+  }
+}
 ```
 
 

@@ -1,6 +1,35 @@
 In this week I put everything together and made the application functional as best i could.
 The trickiest part was getting the sockets to work. I had lots of trouble figuring out how to emit to the appropriate rooms, otherwise the mongodb stuff was all new but I think the amount of time I spent on that isn't out of proportion.
 
+## Database structure  
+For my application i required two things; a list of people the user had matched with and for each match i needed a place were i could save the history of their chat.  
+
+### Matches page  
+For the users matches I made the following structure in mongoDB.  
+<img width="500" src="https://i.imgur.com/qgMjPZx.png">  
+
+Here each document represents a match, each has its uniquely generated id (roomID) the respective names and images of both matches as well as the last message that was sent in the chat.  
+The roomID is used for when javascript is enabled and the user can use sockets to emit to that specific room.  
+The last sent message is updated every time a user sends a message so it represents the last state of the chat.
+The rest of the data entries are pretty straightforward.  
+
+All the data from this collection is used to render the first page, the page with all the matches. On this page I make a distinction between matches with whom you have had/are having a conversation with and new matches with whom there is no chat history.  These two lists are rendered on the matches page as links the user can click on to open the individual chat pages where they can chat with their matches!  
+
+### Chat page  
+
+<img width="500" src="https://i.imgur.com/50RrFHQ.png">  
+
+For the chats each i create a collection for the chat history of each match. Each document represents a message, each has the message content (the users message as a string), a timestamp of the moment the message was sent as well as the name of the person who sent the message.  
+The timestamp is used to represent the time at which a message was sent.  
+The value representing who sent the message comes in handy when rendering the messages to make it very clear who sent a message and so I can style it appropriately.  
+The message content is straightforward.  
+
+All the data from this collection is used to render the chat messages page. On this page I make a distinction between messages from either party, I style the messages to make it clear from who each message was sent, messages from yourself appear aligned to the right-side and messages from your match appear on the aligned to the left-side.  
+
+The chatting functionality relies on sockets to send the data to the server where we write it to the appropriate collection but on this page users have the ability to un-match from the person they are talking to (this is a necessary function in dating applications for many reasons all of which I am not going to list here).  
+The un-matching happens via sockets as well, what happens when you click the button to un-match is that we send an event to the server where we delete the match from the database and make it impossible for either party to access the chat and therefore makes it impossible for the user to message you any longer.  
+That is all the functionalities of the chat-page.   
+
 ## packages
 it had to be a node app but i was free to fill in packages i thought were necessary as long as i could explain why.
 

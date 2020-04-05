@@ -6,7 +6,7 @@ For my application i required two things; a list of people the user had matched 
 
 ### Matches page  
 For the users' matches I made the following structure in mongoDB.  
-<img width="500" src="https://i.imgur.com/qgMjPZx.png">  
+<img src="https://i.imgur.com/qgMjPZx.png">  
 
 Here each document represents a match, each has its uniquely generated id (roomID) the respective names and images of both matches as well as the last message that was sent in the chat.  
 The roomID is used for when javascript is enabled and the user can use sockets to emit to that specific room.  
@@ -17,7 +17,7 @@ All the data from this collection is used to render the first page, the page wit
 
 ### Chat page  
 
-<img width="500" src="https://i.imgur.com/50RrFHQ.png">  
+<img src="https://i.imgur.com/50RrFHQ.png">  
 
 For the chats each i create a collection for the chat history of each match. Each document represents a message, each has the message content (the users message as a string), a timestamp of the moment the message was sent as well as the name of the person who sent the message.  
 The timestamp is used to represent the time at which a message was sent.  

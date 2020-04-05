@@ -34,3 +34,18 @@ here are the colors i use in the app.
   furthermore I try to give the user feedback where necessary/expected to make it easier to understand actions and navigate easier through the app.  
 The rest of the chat is relatively straightforward.  
 
+
+## Requirements / MOSCOW
+To show what features I would like to implement in my application I used the Moscow method, to help my identify must-haves, should-haves, could-haves and would-haves. The method makes the user list features in order of priority to recognise/identify the importance and what the bare-bone application should entail.  
+
+
+#### Must have
+ *The user must be able to see their matches.
+ *The user must be able to see the chat history.
+ *The user must be able to chat with their matches (receiving and sending messages).
+#### Should have
+ *The user should be able to un-match or otherwise disengage with their matches.
+#### Could have
+ *The user could be able to delete messages.
+#### Would like to have
+ *I would like that the user can broadcast a message to all their matches.

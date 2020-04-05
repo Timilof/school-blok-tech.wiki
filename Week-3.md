@@ -85,18 +85,3 @@ I like this one the most and actually want my feature to reflect the usability a
  *The active chats (people you are chatting with) are separated from the inactive ones.  
  *Most apps include the a timestamp and make the messages look different depending on who they are from.(but that makes sense).  
  *Most apps display the last sent message in the chat overview page. So it's not a mystery to what was last said.  
-
-## MOSCOW
-To show what features I would like to implement in my application I used the Moscow method, to help my identify must-haves, should-haves, could-haves and would-haves. The method makes the user list features in order of priority to recognise/identify the importance and what the bare-bone application should entail.  
-
-
-#### Must have
- *The user must be able to see their matches.
- *The user must be able to see the chat history.
- *The user must be able to chat with their matches (receiving and sending messages).
-#### Should have
- *The user should be able to un-match or otherwise disengage with their matches.
-#### Could have
- *The user could be able to delete messages.
-#### Would like to have
- *I would like that the user can broadcast a message to all their matches.

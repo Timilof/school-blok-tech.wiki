@@ -5,7 +5,7 @@ The trickiest part was getting the sockets to work. I had lots of trouble figuri
 For my application i required two things; a list of people the user had matched with and for each match i needed a place were i could save the history of their chat.  
 
 ### Matches page  
-For the users matches I made the following structure in mongoDB.  
+For the users' matches I made the following structure in mongoDB.  
 <img width="500" src="https://i.imgur.com/qgMjPZx.png">  
 
 Here each document represents a match, each has its uniquely generated id (roomID) the respective names and images of both matches as well as the last message that was sent in the chat.  

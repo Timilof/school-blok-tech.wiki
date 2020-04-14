@@ -1,5 +1,7 @@
 In this week we had to combine our parts to make a functional dynamic dating app. I have a small amount of experience working in a team so I'm pretty confident working with many of githubs functionalities, I also found out some new ones like that you can put requirements on pull requests and such. This week we mostly made agreements on coding style and distributed jobs.
 
+you can find the team project wiki [here](https://github.com/KjellRuiter/realfacefeature/wiki)
+
 ## coding style
 - es6
 - Prettier

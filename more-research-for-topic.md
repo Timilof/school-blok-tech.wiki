@@ -1,12 +1,15 @@
 ### Setup
 
 first step is Zeit installeren 
-- tweede stap is het inloggen bij Zeit
-- derde stap is het toevoegen van de Zeit remote op je git repo
-- de vierde stap is het zetten van je environment variables  
-dit doe je door een json file in de root van je applicatie aan te maken en die kun je vullen met je variables.    
+
 ```
-"DB_NAME":"test",
+npm i -g now
+```
+- tweede stap is het inloggen bij Zeit
+- de derde stap is het zetten van je environment variables  
+dit doe je door een now.json file in de root van je applicatie aan te maken en die kun je vullen met een link naar je .env file
+```
+"dotenv":".env",
 ```
 - de vijde stap is het zetten van je start scripts zodat de app op kan starten nadat de build klaar is
 dit doe je door een json file in de root van je applicatie aan te maken en die kun je vullen met een start script
@@ -42,6 +45,5 @@ SPOTIFY_CLIENT_SECRET=secret id for the Spotify api
 
 ### Conclusie
 
-Het deployen was een beetje lasHet deployen op Zeit ging super makkelijk. 
+Het deployen met Zeit leek aanvankelijk heel makkelijk en straightforward, de functionaliteiten zijn er allemaal en het is heel tof. Ik liep echter op een paar problemen en de documentatie kon me er niet echt uit helpen wat wel jammer was. Ik wil er echter wel meer tijd in stoppen want dit ik wil zelf wel graag Zeit gebruiken voor persoonlijke projecten.
 
-Uiteindelijk staat hij [hier) live 

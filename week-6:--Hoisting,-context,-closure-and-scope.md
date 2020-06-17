@@ -83,7 +83,7 @@ boundFoo(); // context is "window"
 I didn't really bind anything in my application but i did think this was very cool so here you have it.
 
 #### source for info on context
-(https://www.youtube.com/watch?v=fjJoX9F_F5g&t=)[bron voor de uitleg van context]
+[bron voor de uitleg van context](https://www.youtube.com/watch?v=fjJoX9F_F5g&t=)
 
 ## Closure
 
@@ -106,4 +106,4 @@ function updateLastMessages(lastMessage, room) {
 ```
 
 #### source info on closure
-(https://www.youtube.com/watch?v=3a0I8ICR1Vg)[closure]
+[closure](https://www.youtube.com/watch?v=3a0I8ICR1Vg)

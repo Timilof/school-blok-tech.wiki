@@ -6,22 +6,6 @@ Whenever you define a variable in the root of the file that variable becomes ava
 
 ### scope in my application
 
-In my code I place my global variables at the top of my document, as you can see below.  
-
-```
-const profile = document.querySelector(".switch-button");
-  const profileButton = document.querySelector(".switch-link");
-  const usernameField = document.querySelector(".username");
-  const profilesPopup = document.querySelector(".popup-profiles");
-  const profileImg = document.querySelector(".switch-link img");
-  const backButton = document.querySelector(".back-button");
-  const sendButton = document.querySelector(".send");
-  const chatArea = document.querySelector(".chat-area");
-  const chatWindow = document.querySelector(".chat-container");
-
-// global variables up top
-```
-
 Below you can see how I apply scope to avoid errors due to two variables with the same name in different functions  
 
 ```
@@ -83,7 +67,7 @@ boundFoo(); // context is "window"
 I didn't really bind anything in my application but i did think this was very cool so here you have it.
 
 #### source for info on context
-[bron voor de uitleg van context](https://www.youtube.com/watch?v=fjJoX9F_F5g&t=)
+[context in javascript](https://www.youtube.com/watch?v=fjJoX9F_F5g&t=)
 
 ## Closure
 
@@ -105,5 +89,53 @@ function updateLastMessages(lastMessage, room) {
   }
 ```
 
-#### source info on closure
+#### info on closure
 [closure](https://www.youtube.com/watch?v=3a0I8ICR1Vg)
+
+## Hoisting
+
+Hoisting is when you call a function before it is declared (so when your function call is higher in the document than where the function is actually declared) the javascript engine literally hoists the function up so you can use it anyways. Normally this shouldn't be possible because documents are read top to bottom so you'd have to declare it before you can use it, but javascript just does that (thx Js).  
+Even though we call the function in our code first, before the function is written, the code still works. This is because of how context execution works in JavaScript. Hoisting works well with other data types and variables. The variables can be initialised and used before they are declared but giving value to variables that are being hoisted won't work... I don't know how to explain in words so I'll show with some code:  
+```
+console.log(num); // Returns "undefined" because only the declaration is hoisted. 
+var num; // declaration is going to be hoisted.
+num = 6; // this will not be hoisted so try to keep that in mind
+```
+
+that's basically it.
+#### Hoisting in my application:
+
+In my code I place my global variables at the top of my document, as you can see below.  
+
+```
+const profile = document.querySelector(".switch-button");
+  const profileButton = document.querySelector(".switch-link");
+  const usernameField = document.querySelector(".username");
+  const profilesPopup = document.querySelector(".popup-profiles");
+  const profileImg = document.querySelector(".switch-link img");
+  const backButton = document.querySelector(".back-button");
+  const sendButton = document.querySelector(".send");
+  const chatArea = document.querySelector(".chat-area");
+  const chatWindow = document.querySelector(".chat-container");
+
+// global variables up top
+```
+
+I have a practice of declaring my function before using them and always declare my global variables at the top of my document. However I do apply hoisting with functions every now and then as seen below where I have a small function that listens for keydown events, hoists and then calls the function ```sendMessage()``` when the Enter-key is pressed.  
+```
+inputField.addEventListener("keydown", function(e) {
+    if (e.key == "Enter") {
+      e.preventDefault();
+      sendMessage();
+    }
+  });
+
+  function sendMessage() {
+    const message = inputField.value;
+    if (message.length < 1) {
+      clearInputfieldAndFocus();
+      return;
+    }
+```
+#### info on hoisting
+[hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)

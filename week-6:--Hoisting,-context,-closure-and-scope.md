@@ -66,8 +66,8 @@ boundFoo(); // context is "window"
 
 I didn't really bind anything in my application but i did think this was very cool so here you have it.
 
-#### source for info on context
-[context in javascript](https://www.youtube.com/watch?v=fjJoX9F_F5g&t=)
+#### source for info on context:
+LearnCode.academy. (2014, July 25). Javascript Context Tutorial - What makes Javascript Weird...and Awesome Pt5. Retrieved June 17, 2020, from https://www.youtube.com/watch?v=fjJoX9F_F5g&t=
 
 ## Closure
 
@@ -90,7 +90,7 @@ function updateLastMessages(lastMessage, room) {
 ```
 
 #### info on closure
-[closure](https://www.youtube.com/watch?v=3a0I8ICR1Vg)
+Web Dev Simplified. (2019, December 3). Learn Closures In 7 Minutes. Retrieved June 17, 2020, from https://www.youtube.com/watch?v=3a0I8ICR1Vg
 
 ## Hoisting
 
@@ -137,5 +137,5 @@ inputField.addEventListener("keydown", function(e) {
       return;
     }
 ```
-#### info on hoisting
-[hoisting](https://developer.mozilla.org/en-US/docs/Glossary/Hoisting)
+#### sources used for hoisting
+mozilla. (2020, March 27). Hoisting. Retrieved June 17, 2020, from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting

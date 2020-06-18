@@ -77,3 +77,5 @@ if (enableScript()) {
 ## summary
 The barebones html-only application works just fine, the form post won't generate any problems for users even in older browsers. When all the css is supported the application is comfortable to use because even if flexbox isn't supported you can still view and interact with the content, although the display seems a bit off. By adding javascript the user can remove all page reloads. We have a single page render and all interactions allow the user to remain within the same page, no page reload, no full page rendering, socket handles the fetching of the new data and you can see the chats change in real-time with sockets. However even without javascript the app functions on a level where from a user standpoint it is nearly indistinguishable from the javascript-version (the only difference being the page reloads which I guess are noticeable from a user perspective).
 
+sources used:  
+Can I Use. (n.d.). Support tables for Html5, css3, etc. Retrieved June 17, 2020, from https://caniuse.com/#search=flexbox
